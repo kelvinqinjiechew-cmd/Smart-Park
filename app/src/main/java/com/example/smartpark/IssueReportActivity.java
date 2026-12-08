@@ -12,11 +12,6 @@ public class IssueReportActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        MapLibre.getInstance(
-                getApplicationContext(),
-                null,
-                WellKnownTileServer.MapLibre
-        );
         setContentView(R.layout.activity_issue_report);
     }
 }

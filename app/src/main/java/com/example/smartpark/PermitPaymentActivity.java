@@ -12,11 +12,6 @@ public class PermitPaymentActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        MapLibre.getInstance(
-                getApplicationContext(),
-                null,
-                WellKnownTileServer.MapLibre
-        );
         setContentView(R.layout.activity_permit_payment);
     }
 }
