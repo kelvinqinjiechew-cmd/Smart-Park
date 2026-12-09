@@ -15,7 +15,6 @@
             android:layout_height="40dp"
             android:background="#008577"/>
 
-        <!-- App Banner -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -45,7 +44,6 @@
                 android:layout_marginTop="4dp"/>
         </LinearLayout>
 
-        <!-- Form Card -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -56,7 +54,6 @@
             android:layout_marginBottom="18dp"
             android:background="@drawable/input_background">
 
-            <!-- Log In / Sign Up Segmented Tabs -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -152,7 +149,6 @@
                 </RadioGroup>
             </LinearLayout>
 
-            <!-- Full Name (Sign Up Only) -->
             <EditText
                 android:id="@+id/etName"
                 android:layout_width="match_parent"
@@ -166,7 +162,6 @@
                 android:layout_marginTop="4dp"
                 android:visibility="gone"/>
 
-            <!-- Student / Staff / Visitor ID -->
             <EditText
                 android:id="@+id/etStudentId"
                 android:layout_width="match_parent"
@@ -180,7 +175,6 @@
                 android:layout_marginTop="6dp"
                 android:maxLength="20"/>
 
-            <!-- Password Row with Show/Hide Toggle -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -214,7 +208,6 @@
                     android:paddingBottom="8dp"/>
             </LinearLayout>
 
-            <!-- Confirm Password (Sign Up Only) -->
             <EditText
                 android:id="@+id/etConfirmPassword"
                 android:layout_width="match_parent"
@@ -229,7 +222,6 @@
                 android:visibility="gone"/>
         </LinearLayout>
 
-        <!-- Primary Submit Button -->
         <TextView
             android:id="@+id/btnSubmit"
             android:layout_width="match_parent"
@@ -245,7 +237,6 @@
             android:layout_marginRight="10dp"
             android:layout_marginBottom="12dp"/>
 
-        <!-- Guest Access Button -->
         <TextView
             android:id="@+id/btnGuest"
             android:layout_width="match_parent"
@@ -261,7 +252,6 @@
             android:layout_marginRight="10dp"
             android:layout_marginBottom="14dp"/>
 
-        <!-- Mode Switch Prompt -->
         <TextView
             android:id="@+id/tvSwitch"
             android:layout_width="match_parent"
