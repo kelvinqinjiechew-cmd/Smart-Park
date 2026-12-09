@@ -1,4 +1,4 @@
-package com.example.smartpark.;
+package com.example.smartpark;
 
 import android.app.AlertDialog;
 import android.content.res.ColorStateList;
