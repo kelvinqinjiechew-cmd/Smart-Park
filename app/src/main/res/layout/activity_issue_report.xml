@@ -1,6 +1,213 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F6FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="#008577"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:background="#008577">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="45dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:paddingBottom="4dp"
+            android:textColor="@android:color/white"
+            android:textSize="40sp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Report an Issue"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:layout_marginStart="5dp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Issue type"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:layout_marginBottom="8dp"/>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:rowCount="3">
+
+                <Button
+                    android:id="@+id/btnFadedLines"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="3dp"
+                    android:text="Faded lines"
+                    android:textSize="12sp"
+                    android:textColor="#777777"
+                    android:backgroundTint="#FFFFFF"/>
+
+                <Button
+                    android:id="@+id/btnBrokenLight"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="3dp"
+                    android:text="Broken light"
+                    android:textSize="12sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#0ABAB5"/>
+
+                <Button
+                    android:id="@+id/btnPothole"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="3dp"
+                    android:text="Pothole"
+                    android:textSize="12sp"
+                    android:textColor="#777777"
+                    android:backgroundTint="#FFFFFF"/>
+
+                <Button
+                    android:id="@+id/btnBlockedSpace"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="3dp"
+                    android:text="Blocked space"
+                    android:textSize="12sp"
+                    android:textColor="#777777"
+                    android:backgroundTint="#FFFFFF"/>
+
+                <Button
+                    android:id="@+id/btnOther"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="3dp"
+                    android:text="Other"
+                    android:textSize="12sp"
+                    android:textColor="#777777"
+                    android:backgroundTint="#FFFFFF"/>
+
+            </GridLayout>
+
+
+            <EditText
+                android:id="@+id/etOtherProblem"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="8dp"
+                android:hint="Please describe the problem"
+                android:padding="12dp"
+                android:textSize="14sp"
+                android:background="@android:drawable/editbox_background"
+                android:visibility="gone"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Photo"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+
+            <LinearLayout
+                android:id="@+id/photoContainer"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="#FFFFFF">
+
+                <ImageView
+                    android:id="@+id/ivPhoto"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:src="@android:drawable/ic_menu_camera"
+                    android:scaleType="fitCenter"/>
+
+                <TextView
+                    android:id="@+id/tvPhotoText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Take photo or upload"
+                    android:textColor="#999999"
+                    android:textSize="13sp"
+                    android:layout_marginTop="5dp"/>
+
+            </LinearLayout>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location"
+                android:textColor="#333333"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"/>
+
+
+            <Spinner
+                android:id="@+id/spinnerLocation"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="#FFFFFF"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnSubmitReport"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="28dp"
+                android:text="Submit Report"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:backgroundTint="#008577"/>
+
+        </LinearLayout>
+
+    </ScrollView>
 
 </LinearLayout>
